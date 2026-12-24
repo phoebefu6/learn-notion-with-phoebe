@@ -76,7 +76,7 @@ paragraph, or drop a component to fit.
 - Contested or missing evidence: teach the disagreement or the gap. "One fact in one place" is the
   textbook form of Codd's 1970 redundancy and consistency problem, never a Codd quotation; quote
   Codd only from the map's three short quotes.
-- NEVER "draw" or "draws"; say the mechanism. Default to the English word; no Chinese terms.
+- Describe chance in plain words; say the mechanism. Default to the English word; no Chinese terms.
 - Ines facts, exactly: fictional freelance user-research consultant, 4 active clients (Aldermoor
   Health, Brightwell Mutual, Corvid Studio, Dunmore Council), 2 past clients (Eastgate Retail,
   Fernhill Labs), 1 part-time contractor, Theo, who recruits participants and takes notes. Her
